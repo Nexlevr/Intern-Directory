@@ -4,7 +4,7 @@
 
 <p align="center"><strong>Official Internship Registry</strong></p>
 
-<p align="center"><strong>1390</strong> listed interns &nbsp;&middot;&nbsp; <a href="https://www.nexlevr.app/">NexLevr website</a></p>
+<p align="center"><strong>1396</strong> listed interns &nbsp;&middot;&nbsp; <a href="https://www.nexlevr.app/">NexLevr website</a></p>
 
 ## <img src="assets/icons/book-open-check.svg" width="22" alt=""> Internship cohorts
 
@@ -1402,3 +1402,9 @@
 | 1388 | `NEX2601388` | Sukhharmandeep Kaur |
 | 1389 | `NEX2601389` | Shri Rakshith K S |
 | 1390 | `NEX2601390` | Ahad Seraz |
+| 1391 | `NEX2601391` | Tuba Saifi |
+| 1392 | `NEX2601392` | Priyanshi Verma |
+| 1393 | `NEX2601393` | Ommey Saba |
+| 1394 | `NEX2601394` | Nimra Yaseen |
+| 1395 | `NEX2601395` | Syeda Kisa Zehra |
+| 1396 | `NEX2601396` | Niyat Halefom |
