@@ -4,7 +4,7 @@
 
 <p align="center"><strong>Official Internship Registry</strong></p>
 
-<p align="center"><strong>1321</strong> listed interns &nbsp;&middot;&nbsp; <a href="https://www.nexlevr.app/">NexLevr website</a></p>
+<p align="center"><strong>1390</strong> listed interns &nbsp;&middot;&nbsp; <a href="https://www.nexlevr.app/">NexLevr website</a></p>
 
 ## <img src="assets/icons/book-open-check.svg" width="22" alt=""> Internship cohorts
 
@@ -1333,3 +1333,72 @@
 | 1319 | `NEX2601319` | Vanshika Agarwal |
 | 1320 | `NEX2601320` | Patel Riya Rajendrakumar |
 | 1321 | `NEX2601321` | Rohan Bhowmik |
+| 1322 | `NEX2601322` | Subhamshree Mohanty |
+| 1323 | `NEX2601323` | Tushar Kumar Bordhan |
+| 1324 | `NEX2601324` | Sk Fazle Wasim |
+| 1325 | `NEX2601325` | Saheli Sarkar |
+| 1326 | `NEX2601326` | AZKA SAJJAD |
+| 1327 | `NEX2601327` | Blada chems eddine |
+| 1328 | `NEX2601328` | Muhammad Zikriya |
+| 1329 | `NEX2601329` | Tehreem Fatima |
+| 1330 | `NEX2601330` | Bushra khan |
+| 1331 | `NEX2601331` | Devansh Tripathi |
+| 1332 | `NEX2601332` | FARHAN AHMED SIRAJ |
+| 1333 | `NEX2601333` | Argenita Zekaj |
+| 1334 | `NEX2601334` | Nikol Damyanova Nikolova |
+| 1335 | `NEX2601335` | Iman Shams Ali |
+| 1336 | `NEX2601336` | Vanishree |
+| 1337 | `NEX2601337` | Rifat Ahammed Arafat |
+| 1338 | `NEX2601338` | Swathi R |
+| 1339 | `NEX2601339` | Sudharsan s |
+| 1340 | `NEX2601340` | JEEVA P SANIL |
+| 1341 | `NEX2601341` | Maryam |
+| 1342 | `NEX2601342` | Aditi Anand Hundre |
+| 1343 | `NEX2601343` | Amber Mehak |
+| 1344 | `NEX2601344` | Noor ul Emaan |
+| 1345 | `NEX2601345` | Anuj Agrawal |
+| 1346 | `NEX2601346` | Syeda Mariyam Siddiqa |
+| 1347 | `NEX2601347` | Belqees Iqbal |
+| 1348 | `NEX2601348` | Kaniz Farhana Akhi |
+| 1349 | `NEX2601349` | Kainat Fatima |
+| 1350 | `NEX2601350` | Neeraj J |
+| 1351 | `NEX2601351` | Farah Fida |
+| 1352 | `NEX2601352` | Nayeem Islam |
+| 1353 | `NEX2601353` | Vanka sumana veera bhavya sri |
+| 1354 | `NEX2601354` | Krishna Garg |
+| 1355 | `NEX2601355` | Aaryan Mahesh Chaudhari |
+| 1356 | `NEX2601356` | Salima Usman Jibril |
+| 1357 | `NEX2601357` | Muhammad Tahir |
+| 1358 | `NEX2601358` | Muhammad Usman |
+| 1359 | `NEX2601359` | Ojo Adewale Samuel |
+| 1360 | `NEX2601360` | Alhasan Mohammed Turki |
+| 1361 | `NEX2601361` | Madugula Vijaya Laxmi |
+| 1362 | `NEX2601362` | Laiba Saeed |
+| 1363 | `NEX2601363` | Priya Nautiyal |
+| 1364 | `NEX2601364` | Kruthajna S |
+| 1365 | `NEX2601365` | Aleeza Batool |
+| 1366 | `NEX2601366` | Zoha |
+| 1367 | `NEX2601367` | Oyeniyi peace |
+| 1368 | `NEX2601368` | Rakan halim zeitouny |
+| 1369 | `NEX2601369` | Minakshee Yadav |
+| 1370 | `NEX2601370` | T. Bhavika Varma |
+| 1371 | `NEX2601371` | Hafsa Khan |
+| 1372 | `NEX2601372` | Adenigba Sufficient |
+| 1373 | `NEX2601373` | Javeria Ejaz |
+| 1374 | `NEX2601374` | Shamila Mirza I |
+| 1375 | `NEX2601375` | Paras Kosambe |
+| 1376 | `NEX2601376` | Jonayed Hossain |
+| 1377 | `NEX2601377` | Mohammed Omer Farooq |
+| 1378 | `NEX2601378` | Mutee Ur Rehman |
+| 1379 | `NEX2601379` | Umehani |
+| 1380 | `NEX2601380` | Laiba Ashfaq |
+| 1381 | `NEX2601381` | Laraib Ahmed |
+| 1382 | `NEX2601382` | Aya Gharbi |
+| 1383 | `NEX2601383` | Sayidul Fitrah Mulya |
+| 1384 | `NEX2601384` | Nooraleeman Adel Al-shawesh |
+| 1385 | `NEX2601385` | Rahima Baig |
+| 1386 | `NEX2601386` | Dharani P |
+| 1387 | `NEX2601387` | Prriyanshi Parihar |
+| 1388 | `NEX2601388` | Sukhharmandeep Kaur |
+| 1389 | `NEX2601389` | Shri Rakshith K S |
+| 1390 | `NEX2601390` | Ahad Seraz |
