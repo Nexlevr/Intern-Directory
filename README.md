@@ -4,7 +4,7 @@
 
 <p align="center"><strong>Official Internship Registry</strong></p>
 
-<p align="center"><strong>1396</strong> listed interns &nbsp;&middot;&nbsp; <a href="https://www.nexlevr.app/">NexLevr website</a></p>
+<p align="center"><strong>1398</strong> listed interns &nbsp;&middot;&nbsp; <a href="https://www.nexlevr.app/">NexLevr website</a></p>
 
 ## <img src="assets/icons/book-open-check.svg" width="22" alt=""> Internship cohorts
 
@@ -1408,3 +1408,5 @@
 | 1394 | `NEX2601394` | Nimra Yaseen |
 | 1395 | `NEX2601395` | Syeda Kisa Zehra |
 | 1396 | `NEX2601396` | Niyat Halefom |
+| 1397 | `NEX2601397` | Himanshu Verma |
+| 1398 | `NEX2601398` | Blada Chems Eddine |
