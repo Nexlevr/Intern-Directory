@@ -1,10 +1,10 @@
-<p align="center"><a href="https://www.nexlevr.app/"><img src="assets/nexlevr-symbol.png" width="112" alt="NexLevr"></a></p>
+<p align="center"><a href="https://nexlevr.janeeshp.com/"><img src="assets/nexlevr-symbol.png" width="112" alt="NexLevr"></a></p>
 
 <h1 align="center">NexLevr Intern Directory</h1>
 
 <p align="center"><strong>Official Internship Registry</strong></p>
 
-<p align="center"><strong>1398</strong> listed interns &nbsp;&middot;&nbsp; <a href="https://www.nexlevr.app/">NexLevr website</a></p>
+<p align="center"><strong>1398</strong> listed interns &nbsp;&middot;&nbsp; <a href="https://nexlevr.janeeshp.com/">NexLevr website</a></p>
 
 ## <img src="assets/icons/book-open-check.svg" width="22" alt=""> Internship cohorts
 
