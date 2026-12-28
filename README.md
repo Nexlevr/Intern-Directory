@@ -1,6 +1,4 @@
-<p align="center"><a href="https://nexlevr.janeeshp.com/"><img src="assets/nexlevr-symbol.png" width="112" alt="NexLevr"></a></p>
-
-<h1 align="center">NexLevr Intern Directory</h1>
+<h1 align="center"><a href="https://nexlevr.janeeshp.com/"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/intern-directory.webp" alt="NexLevr Intern Directory" width="100%"></a></h1>
 
 <p align="center"><strong>Official Internship Registry</strong></p>
 
