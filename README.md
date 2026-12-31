@@ -2,7 +2,7 @@
 
 <p align="center"><strong>Official Internship Registry</strong></p>
 
-<p align="center"><strong>1398</strong> listed interns &nbsp;&middot;&nbsp; <a href="https://nexlevr.janeeshp.com/">NexLevr website</a></p>
+<p align="center"><strong>1581</strong> listed interns &nbsp;&middot;&nbsp; <a href="https://nexlevr.janeeshp.com/">NexLevr website</a></p>
 
 ## <img src="assets/icons/book-open-check.svg" width="22" alt=""> Internship cohorts
 
@@ -1589,3 +1589,5 @@
 | 1577 | `NEX2601577` | Uvaneswaran B |
 | 1578 | `NEX2601578` | Vansh Bansal |
 | 1579 | `NEX2601579` | Manshu Gupta |
+| 1580 | `NEX2601580` | Mahek Mitesh Patel |
+| 1581 | `NEX2601581` | Devya Nand |
