@@ -61,14 +61,10 @@ Got a NexLevr certificate to check? It takes a minute.
 ### 2026
 
 <!-- list:start -->
-<p align="center"><sub>Jump to &nbsp; <a href="#g1">1&ndash;100</a> &nbsp;&middot;&nbsp; <a href="#g101">101&ndash;200</a> &nbsp;&middot;&nbsp; <a href="#g201">201&ndash;300</a> &nbsp;&middot;&nbsp; <a href="#g301">301&ndash;400</a> &nbsp;&middot;&nbsp; <a href="#g401">401&ndash;500</a> &nbsp;&middot;&nbsp; <a href="#g501">501&ndash;600</a> &nbsp;&middot;&nbsp; <a href="#g601">601&ndash;700</a> &nbsp;&middot;&nbsp; <a href="#g701">701&ndash;800</a> &nbsp;&middot;&nbsp; <a href="#g801">801&ndash;900</a> &nbsp;&middot;&nbsp; <a href="#g901">901&ndash;1000</a> &nbsp;&middot;&nbsp; <a href="#g1001">1001&ndash;1100</a> &nbsp;&middot;&nbsp; <a href="#g1101">1101&ndash;1200</a> &nbsp;&middot;&nbsp; <a href="#g1201">1201&ndash;1300</a> &nbsp;&middot;&nbsp; <a href="#g1301">1301&ndash;1400</a> &nbsp;&middot;&nbsp; <a href="#g1401">1401&ndash;1500</a> &nbsp;&middot;&nbsp; <a href="#g1501">1501&ndash;1581</a></sub></p>
-
-<a name="g1"></a>
-<details open>
-<summary><b>Interns 1 &ndash; 100</b></summary>
+<div align="center">
 
 | # | Intern ID | Intern Name |
-| :---: | :---: | :--- |
+| :---: | :---: | :---: |
 | 1 | `NEX2600001` | Janeesh P |
 | 2 | `NEX2600002` | Abrar Ahamed |
 | 3 | `NEX2600003` | Lokeswari M |
@@ -169,15 +165,6 @@ Got a NexLevr certificate to check? It takes a minute.
 | 98 | `NEX2600098` | Yoganitheeswaran B |
 | 99 | `NEX2600099` | KANIKA S |
 | 100 | `NEX2600100` | Monika S |
-
-</details>
-
-<a name="g101"></a>
-<details open>
-<summary><b>Interns 101 &ndash; 200</b></summary>
-
-| # | Intern ID | Intern Name |
-| :---: | :---: | :--- |
 | 101 | `NEX2600101` | SANDHYA T |
 | 102 | `NEX2600102` | VISWAJIT S |
 | 103 | `NEX2600103` | Arunadevi K |
@@ -278,15 +265,6 @@ Got a NexLevr certificate to check? It takes a minute.
 | 198 | `NEX2600198` | YOHAAN SAJI |
 | 199 | `NEX2600199` | P.Devi Padmavathi |
 | 200 | `NEX2600200` | VARSHINI S |
-
-</details>
-
-<a name="g201"></a>
-<details open>
-<summary><b>Interns 201 &ndash; 300</b></summary>
-
-| # | Intern ID | Intern Name |
-| :---: | :---: | :--- |
 | 201 | `NEX2600201` | Swetha.R |
 | 202 | `NEX2600202` | SHARNITHA V |
 | 203 | `NEX2600203` | SAILATHIKA J |
@@ -387,15 +365,6 @@ Got a NexLevr certificate to check? It takes a minute.
 | 298 | `NEX2600298` | Kirthika S |
 | 299 | `NEX2600299` | Anshika Pandey |
 | 300 | `NEX2600300` | B Pranav |
-
-</details>
-
-<a name="g301"></a>
-<details open>
-<summary><b>Interns 301 &ndash; 400</b></summary>
-
-| # | Intern ID | Intern Name |
-| :---: | :---: | :--- |
 | 301 | `NEX2600301` | SOMESHWARAN P |
 | 302 | `NEX2600302` | Kavin Raj N V |
 | 303 | `NEX2600303` | Ramya Raikar |
@@ -496,15 +465,6 @@ Got a NexLevr certificate to check? It takes a minute.
 | 398 | `NEX2600398` | ROCKY KUNDU |
 | 399 | `NEX2600399` | Nishul |
 | 400 | `NEX2600400` | R Ashiga Evanjelin |
-
-</details>
-
-<a name="g401"></a>
-<details open>
-<summary><b>Interns 401 &ndash; 500</b></summary>
-
-| # | Intern ID | Intern Name |
-| :---: | :---: | :--- |
 | 401 | `NEX2600401` | SRINIDHI M |
 | 402 | `NEX2600402` | Raja Priya.E |
 | 403 | `NEX2600403` | KANISHK SINGH |
@@ -605,15 +565,6 @@ Got a NexLevr certificate to check? It takes a minute.
 | 498 | `NEX2600498` | NEHA JAIN.R |
 | 499 | `NEX2600499` | Bharath S Gujjar |
 | 500 | `NEX2600500` | Badri Mahesh Bala Dath |
-
-</details>
-
-<a name="g501"></a>
-<details open>
-<summary><b>Interns 501 &ndash; 600</b></summary>
-
-| # | Intern ID | Intern Name |
-| :---: | :---: | :--- |
 | 501 | `NEX2600501` | Yuvraj Pandey |
 | 502 | `NEX2600502` | Pathan Munva Khan |
 | 503 | `NEX2600503` | CHANCHAL LUNA |
@@ -714,15 +665,6 @@ Got a NexLevr certificate to check? It takes a minute.
 | 598 | `NEX2600598` | Sudip Das Ghosh |
 | 599 | `NEX2600599` | Jaya Surya Vasa |
 | 600 | `NEX2600600` | Smita Mishra |
-
-</details>
-
-<a name="g601"></a>
-<details open>
-<summary><b>Interns 601 &ndash; 700</b></summary>
-
-| # | Intern ID | Intern Name |
-| :---: | :---: | :--- |
 | 601 | `NEX2600601` | Peshavadiya Chirag |
 | 602 | `NEX2600602` | Prashant Kumar |
 | 603 | `NEX2600603` | GOPIKA B |
@@ -823,15 +765,6 @@ Got a NexLevr certificate to check? It takes a minute.
 | 698 | `NEX2600698` | Krishna Bhardwaj |
 | 699 | `NEX2600699` | Christian Graham |
 | 700 | `NEX2600700` | Tharun N V |
-
-</details>
-
-<a name="g701"></a>
-<details open>
-<summary><b>Interns 701 &ndash; 800</b></summary>
-
-| # | Intern ID | Intern Name |
-| :---: | :---: | :--- |
 | 701 | `NEX2600701` | Diya Attri |
 | 702 | `NEX2600702` | Antony Nibish.S |
 | 703 | `NEX2600703` | M. Micheal Melkiyo |
@@ -932,15 +865,6 @@ Got a NexLevr certificate to check? It takes a minute.
 | 798 | `NEX2600798` | Kawshic |
 | 799 | `NEX2600799` | Srishti Singh |
 | 800 | `NEX2600800` | Umra Waqui |
-
-</details>
-
-<a name="g801"></a>
-<details open>
-<summary><b>Interns 801 &ndash; 900</b></summary>
-
-| # | Intern ID | Intern Name |
-| :---: | :---: | :--- |
 | 801 | `NEX2600801` | Afifa |
 | 802 | `NEX2600802` | Suryawanshi Prachi Sanjay |
 | 803 | `NEX2600803` | Aman Kumar Yadav |
@@ -1041,15 +965,6 @@ Got a NexLevr certificate to check? It takes a minute.
 | 898 | `NEX2600898` | Surya E |
 | 899 | `NEX2600899` | Mallappa Channabasappa Telabakkanavar |
 | 900 | `NEX2600900` | Vaishnavi Sagade |
-
-</details>
-
-<a name="g901"></a>
-<details open>
-<summary><b>Interns 901 &ndash; 1000</b></summary>
-
-| # | Intern ID | Intern Name |
-| :---: | :---: | :--- |
 | 901 | `NEX2600901` | Santosh bishnoi |
 | 902 | `NEX2600902` | Khawaja Usman Shabbir |
 | 903 | `NEX2600903` | Aastha Ghildiyal |
@@ -1150,15 +1065,6 @@ Got a NexLevr certificate to check? It takes a minute.
 | 998 | `NEX2600998` | Ritesh Raj |
 | 999 | `NEX2600999` | Kalagiri Manivardhan Reddy |
 | 1000 | `NEX2601000` | Himanshu Pal |
-
-</details>
-
-<a name="g1001"></a>
-<details open>
-<summary><b>Interns 1001 &ndash; 1100</b></summary>
-
-| # | Intern ID | Intern Name |
-| :---: | :---: | :--- |
 | 1001 | `NEX2601001` | Pranav Kadam |
 | 1002 | `NEX2601002` | Islamiat Sharomi Abisoye |
 | 1003 | `NEX2601003` | Rhoda Dada |
@@ -1259,15 +1165,6 @@ Got a NexLevr certificate to check? It takes a minute.
 | 1098 | `NEX2601098` | Somaia hamid ibrahim salih |
 | 1099 | `NEX2601099` | Balaji Poomalai |
 | 1100 | `NEX2601100` | Maxwell wire |
-
-</details>
-
-<a name="g1101"></a>
-<details open>
-<summary><b>Interns 1101 &ndash; 1200</b></summary>
-
-| # | Intern ID | Intern Name |
-| :---: | :---: | :--- |
 | 1101 | `NEX2601101` | Geetesh Ramesh Naik |
 | 1102 | `NEX2601102` | Vidit Srivastava |
 | 1103 | `NEX2601103` | Atanu Barua |
@@ -1368,15 +1265,6 @@ Got a NexLevr certificate to check? It takes a minute.
 | 1198 | `NEX2601198` | Darshan S |
 | 1199 | `NEX2601199` | Md Asad Anwer |
 | 1200 | `NEX2601200` | Laxmi Virupakshi Naik |
-
-</details>
-
-<a name="g1201"></a>
-<details open>
-<summary><b>Interns 1201 &ndash; 1300</b></summary>
-
-| # | Intern ID | Intern Name |
-| :---: | :---: | :--- |
 | 1201 | `NEX2601201` | Neelapuram Tejaswani |
 | 1202 | `NEX2601202` | Charitha Pachva |
 | 1203 | `NEX2601203` | Shubham Nayak |
@@ -1477,15 +1365,6 @@ Got a NexLevr certificate to check? It takes a minute.
 | 1298 | `NEX2601298` | Mohammad Sajibul Islam |
 | 1299 | `NEX2601299` | Ashish Saini |
 | 1300 | `NEX2601300` | Gaurav Gajanab Sakhare |
-
-</details>
-
-<a name="g1301"></a>
-<details open>
-<summary><b>Interns 1301 &ndash; 1400</b></summary>
-
-| # | Intern ID | Intern Name |
-| :---: | :---: | :--- |
 | 1301 | `NEX2601301` | Shivam Rajkumar Patel |
 | 1302 | `NEX2601302` | Tharunika.N |
 | 1303 | `NEX2601303` | Pichhili harshitha |
@@ -1586,15 +1465,6 @@ Got a NexLevr certificate to check? It takes a minute.
 | 1398 | `NEX2601398` | Blada Chems Eddine |
 | 1399 | `NEX2601399` | Ruqiya Ali  |
 | 1400 | `NEX2601400` | CHEEPURLA HARSHITH |
-
-</details>
-
-<a name="g1401"></a>
-<details open>
-<summary><b>Interns 1401 &ndash; 1500</b></summary>
-
-| # | Intern ID | Intern Name |
-| :---: | :---: | :--- |
 | 1401 | `NEX2601401` | Alexandra-Elena Telescu |
 | 1402 | `NEX2601402` | Bhuvana Lakshmi Nicchenakolla |
 | 1403 | `NEX2601403` | Emmanuella Larbi |
@@ -1695,15 +1565,6 @@ Got a NexLevr certificate to check? It takes a minute.
 | 1498 | `NEX2601498` | Konam Pooja |
 | 1499 | `NEX2601499` | Ekwueme Praise Peace |
 | 1500 | `NEX2601500` | Pranjali Chauhan |
-
-</details>
-
-<a name="g1501"></a>
-<details open>
-<summary><b>Interns 1501 &ndash; 1581</b></summary>
-
-| # | Intern ID | Intern Name |
-| :---: | :---: | :--- |
 | 1501 | `NEX2601501` | Adekoya Precious |
 | 1502 | `NEX2601502` | Precious Folagbade |
 | 1503 | `NEX2601503` | Purva Patharkar |
@@ -1786,7 +1647,7 @@ Got a NexLevr certificate to check? It takes a minute.
 | 1580 | `NEX2601580` | Mahek Mitesh Patel |
 | 1581 | `NEX2601581` | Devya Nand |
 
-</details>
+</div>
 <!-- list:end -->
 
 ---

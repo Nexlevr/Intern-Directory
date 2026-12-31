@@ -25,8 +25,8 @@ Examples
 
 IDs continue automatically from the highest ID in interns.csv
 (NEX2601579 -> NEX2601580 -> ...). The README list is rebuilt between the
-<!-- list:start --> and <!-- list:end --> markers: rows are grouped in blocks
-of 100, with a jump menu on top. The "listed interns" count is updated too.
+<!-- list:start --> and <!-- list:end --> markers as one centered table.
+The "listed interns" count is updated too.
 """
 import argparse
 import csv
@@ -36,7 +36,6 @@ import subprocess
 import sys
 from pathlib import Path
 
-GROUP = 100
 ID_RE = re.compile(r"^NEX(\d{7})$")
 COUNT_RE = re.compile(r"(<strong>)\d+(</strong> listed interns)")
 ROW_RE = re.compile(r"^\| (\d+) \| `(NEX\d{7})` \| (.*) \|\s*$")
@@ -68,24 +67,15 @@ def read_csv(path: Path):
 
 def render_list(rows):
     """rows: list of (serial, id, markdown_name). Returns the README list block."""
-    groups = [rows[i:i + GROUP] for i in range(0, len(rows), GROUP)]
-    nav = " &nbsp;&middot;&nbsp; ".join(
-        f'<a href="#g{g[0][0]}">{g[0][0]}&ndash;{g[-1][0]}</a>' for g in groups
-    )
-    out = [f'<p align="center"><sub>Jump to &nbsp; {nav}</sub></p>', ""]
-    for g in groups:
-        lo, hi = g[0][0], g[-1][0]
-        out += [
-            f'<a name="g{lo}"></a>',
-            "<details open>",
-            f"<summary><b>Interns {lo} &ndash; {hi}</b></summary>",
-            "",
-            "| # | Intern ID | Intern Name |",
-            "| :---: | :---: | :--- |",
-        ]
-        out += [f"| {s} | `{i}` | {n} |" for s, i, n in g]
-        out += ["", "</details>", ""]
-    return "\n".join(out).rstrip("\n")
+    out = [
+        '<div align="center">',
+        "",
+        "| # | Intern ID | Intern Name |",
+        "| :---: | :---: | :---: |",
+    ]
+    out += [f"| {s} | `{i}` | {n} |" for s, i, n in rows]
+    out += ["", "</div>"]
+    return "\n".join(out)
 
 
 def main():
