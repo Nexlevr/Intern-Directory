@@ -4,12 +4,71 @@
 
 <p align="center"><strong>1581</strong> listed interns &nbsp;&middot;&nbsp; <a href="https://nexlevr.janeeshp.com/">NexLevr website</a></p>
 
+<p align="center">
+<a href="https://nexlevr.janeeshp.com/proof"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/certificate.webp" width="270" alt="Check a certificate"></a>
+<a href="https://forms.gle/HyfprducMprNCnbH9"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/apply.webp" width="270" alt="Apply for the free internship"></a>
+<a href="https://nexlevr.janeeshp.com/tasks"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/tasks.webp" width="270" alt="Browse the internship tasks"></a>
+</p>
+
+<p align="center"><a href="#find-your-name"><strong>Find your name</strong></a> &nbsp;|&nbsp; <a href="#verify-a-certificate"><strong>Verify a certificate</strong></a> &nbsp;|&nbsp; <a href="#internship-cohorts"><strong>Jump to the list</strong></a> &nbsp;|&nbsp; <a href="interns.csv"><strong>Download interns.csv</strong></a></p>
+
+---
+
+## <img src="assets/icons/graduation-cap.svg" width="22" alt=""> About this registry
+
+<img align="right" width="130" src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/62-robot-laptop.webp" alt="">
+
+Every intern in the **free, remote NexLevr internship** is assigned a unique certificate ID. This is the public list of all of them: one ID, one name, in the order the IDs were issued.
+
+- **One ID per certificate:** IDs look like `NEX2600001`, and each one belongs to a single entry.
+- **Open to everyone:** employers, colleges and recruiters can check the list without signing in.
+- **Plain data:** the same list is available as [interns.csv](interns.csv).
+
+<br clear="right">
+
+---
+
+## <img src="assets/icons/search.svg" width="22" alt=""> Find your name
+
+<img align="right" width="110" src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/stickers/71-robot-hi.webp" alt="">
+
+1. Scroll down to the [list](#internship-cohorts).
+2. Press **Ctrl + F** (**Cmd + F** on a Mac) and type your name.
+3. Your row shows your **Intern ID**.
+
+Prefer a spreadsheet? Open **[interns.csv](interns.csv)** and search there.
+
+**Name spelled differently, or missing?** Write to [`nexlevrverify@gmail.com`](mailto:nexlevrverify@gmail.com) with your full name and application email.
+
+<br clear="right">
+
+---
+
+## <img src="assets/icons/shield-check.svg" width="22" alt=""> Verify a certificate
+
+Got a NexLevr certificate to check? It takes a minute.
+
+| Step | What to do |
+| :---: | :--- |
+| **01** | Find the **certificate ID** printed on the certificate (for example `NEX2600001`). |
+| **02** | Confirm the ID and name match the row in the [list below](#internship-cohorts). |
+| **03** | For the full record, enter the ID on the **[official verification page](https://nexlevr.janeeshp.com/proof)**. |
+
+---
+
 ## <img src="assets/icons/book-open-check.svg" width="22" alt=""> Internship cohorts
 
 ### 2026
 
-| Serial Number | Intern ID | Intern Name |
-| ---: | :--- | :--- |
+<!-- list:start -->
+<p align="center"><sub>Jump to &nbsp; <a href="#g1">1&ndash;100</a> &nbsp;&middot;&nbsp; <a href="#g101">101&ndash;200</a> &nbsp;&middot;&nbsp; <a href="#g201">201&ndash;300</a> &nbsp;&middot;&nbsp; <a href="#g301">301&ndash;400</a> &nbsp;&middot;&nbsp; <a href="#g401">401&ndash;500</a> &nbsp;&middot;&nbsp; <a href="#g501">501&ndash;600</a> &nbsp;&middot;&nbsp; <a href="#g601">601&ndash;700</a> &nbsp;&middot;&nbsp; <a href="#g701">701&ndash;800</a> &nbsp;&middot;&nbsp; <a href="#g801">801&ndash;900</a> &nbsp;&middot;&nbsp; <a href="#g901">901&ndash;1000</a> &nbsp;&middot;&nbsp; <a href="#g1001">1001&ndash;1100</a> &nbsp;&middot;&nbsp; <a href="#g1101">1101&ndash;1200</a> &nbsp;&middot;&nbsp; <a href="#g1201">1201&ndash;1300</a> &nbsp;&middot;&nbsp; <a href="#g1301">1301&ndash;1400</a> &nbsp;&middot;&nbsp; <a href="#g1401">1401&ndash;1500</a> &nbsp;&middot;&nbsp; <a href="#g1501">1501&ndash;1581</a></sub></p>
+
+<a name="g1"></a>
+<details open>
+<summary><b>Interns 1 &ndash; 100</b></summary>
+
+| # | Intern ID | Intern Name |
+| :---: | :---: | :--- |
 | 1 | `NEX2600001` | Janeesh P |
 | 2 | `NEX2600002` | Abrar Ahamed |
 | 3 | `NEX2600003` | Lokeswari M |
@@ -110,6 +169,15 @@
 | 98 | `NEX2600098` | Yoganitheeswaran B |
 | 99 | `NEX2600099` | KANIKA S |
 | 100 | `NEX2600100` | Monika S |
+
+</details>
+
+<a name="g101"></a>
+<details open>
+<summary><b>Interns 101 &ndash; 200</b></summary>
+
+| # | Intern ID | Intern Name |
+| :---: | :---: | :--- |
 | 101 | `NEX2600101` | SANDHYA T |
 | 102 | `NEX2600102` | VISWAJIT S |
 | 103 | `NEX2600103` | Arunadevi K |
@@ -210,6 +278,15 @@
 | 198 | `NEX2600198` | YOHAAN SAJI |
 | 199 | `NEX2600199` | P.Devi Padmavathi |
 | 200 | `NEX2600200` | VARSHINI S |
+
+</details>
+
+<a name="g201"></a>
+<details open>
+<summary><b>Interns 201 &ndash; 300</b></summary>
+
+| # | Intern ID | Intern Name |
+| :---: | :---: | :--- |
 | 201 | `NEX2600201` | Swetha.R |
 | 202 | `NEX2600202` | SHARNITHA V |
 | 203 | `NEX2600203` | SAILATHIKA J |
@@ -310,6 +387,15 @@
 | 298 | `NEX2600298` | Kirthika S |
 | 299 | `NEX2600299` | Anshika Pandey |
 | 300 | `NEX2600300` | B Pranav |
+
+</details>
+
+<a name="g301"></a>
+<details open>
+<summary><b>Interns 301 &ndash; 400</b></summary>
+
+| # | Intern ID | Intern Name |
+| :---: | :---: | :--- |
 | 301 | `NEX2600301` | SOMESHWARAN P |
 | 302 | `NEX2600302` | Kavin Raj N V |
 | 303 | `NEX2600303` | Ramya Raikar |
@@ -410,6 +496,15 @@
 | 398 | `NEX2600398` | ROCKY KUNDU |
 | 399 | `NEX2600399` | Nishul |
 | 400 | `NEX2600400` | R Ashiga Evanjelin |
+
+</details>
+
+<a name="g401"></a>
+<details open>
+<summary><b>Interns 401 &ndash; 500</b></summary>
+
+| # | Intern ID | Intern Name |
+| :---: | :---: | :--- |
 | 401 | `NEX2600401` | SRINIDHI M |
 | 402 | `NEX2600402` | Raja Priya.E |
 | 403 | `NEX2600403` | KANISHK SINGH |
@@ -510,6 +605,15 @@
 | 498 | `NEX2600498` | NEHA JAIN.R |
 | 499 | `NEX2600499` | Bharath S Gujjar |
 | 500 | `NEX2600500` | Badri Mahesh Bala Dath |
+
+</details>
+
+<a name="g501"></a>
+<details open>
+<summary><b>Interns 501 &ndash; 600</b></summary>
+
+| # | Intern ID | Intern Name |
+| :---: | :---: | :--- |
 | 501 | `NEX2600501` | Yuvraj Pandey |
 | 502 | `NEX2600502` | Pathan Munva Khan |
 | 503 | `NEX2600503` | CHANCHAL LUNA |
@@ -610,6 +714,15 @@
 | 598 | `NEX2600598` | Sudip Das Ghosh |
 | 599 | `NEX2600599` | Jaya Surya Vasa |
 | 600 | `NEX2600600` | Smita Mishra |
+
+</details>
+
+<a name="g601"></a>
+<details open>
+<summary><b>Interns 601 &ndash; 700</b></summary>
+
+| # | Intern ID | Intern Name |
+| :---: | :---: | :--- |
 | 601 | `NEX2600601` | Peshavadiya Chirag |
 | 602 | `NEX2600602` | Prashant Kumar |
 | 603 | `NEX2600603` | GOPIKA B |
@@ -710,6 +823,15 @@
 | 698 | `NEX2600698` | Krishna Bhardwaj |
 | 699 | `NEX2600699` | Christian Graham |
 | 700 | `NEX2600700` | Tharun N V |
+
+</details>
+
+<a name="g701"></a>
+<details open>
+<summary><b>Interns 701 &ndash; 800</b></summary>
+
+| # | Intern ID | Intern Name |
+| :---: | :---: | :--- |
 | 701 | `NEX2600701` | Diya Attri |
 | 702 | `NEX2600702` | Antony Nibish.S |
 | 703 | `NEX2600703` | M. Micheal Melkiyo |
@@ -810,6 +932,15 @@
 | 798 | `NEX2600798` | Kawshic |
 | 799 | `NEX2600799` | Srishti Singh |
 | 800 | `NEX2600800` | Umra Waqui |
+
+</details>
+
+<a name="g801"></a>
+<details open>
+<summary><b>Interns 801 &ndash; 900</b></summary>
+
+| # | Intern ID | Intern Name |
+| :---: | :---: | :--- |
 | 801 | `NEX2600801` | Afifa |
 | 802 | `NEX2600802` | Suryawanshi Prachi Sanjay |
 | 803 | `NEX2600803` | Aman Kumar Yadav |
@@ -910,6 +1041,15 @@
 | 898 | `NEX2600898` | Surya E |
 | 899 | `NEX2600899` | Mallappa Channabasappa Telabakkanavar |
 | 900 | `NEX2600900` | Vaishnavi Sagade |
+
+</details>
+
+<a name="g901"></a>
+<details open>
+<summary><b>Interns 901 &ndash; 1000</b></summary>
+
+| # | Intern ID | Intern Name |
+| :---: | :---: | :--- |
 | 901 | `NEX2600901` | Santosh bishnoi |
 | 902 | `NEX2600902` | Khawaja Usman Shabbir |
 | 903 | `NEX2600903` | Aastha Ghildiyal |
@@ -1010,6 +1150,15 @@
 | 998 | `NEX2600998` | Ritesh Raj |
 | 999 | `NEX2600999` | Kalagiri Manivardhan Reddy |
 | 1000 | `NEX2601000` | Himanshu Pal |
+
+</details>
+
+<a name="g1001"></a>
+<details open>
+<summary><b>Interns 1001 &ndash; 1100</b></summary>
+
+| # | Intern ID | Intern Name |
+| :---: | :---: | :--- |
 | 1001 | `NEX2601001` | Pranav Kadam |
 | 1002 | `NEX2601002` | Islamiat Sharomi Abisoye |
 | 1003 | `NEX2601003` | Rhoda Dada |
@@ -1110,6 +1259,15 @@
 | 1098 | `NEX2601098` | Somaia hamid ibrahim salih |
 | 1099 | `NEX2601099` | Balaji Poomalai |
 | 1100 | `NEX2601100` | Maxwell wire |
+
+</details>
+
+<a name="g1101"></a>
+<details open>
+<summary><b>Interns 1101 &ndash; 1200</b></summary>
+
+| # | Intern ID | Intern Name |
+| :---: | :---: | :--- |
 | 1101 | `NEX2601101` | Geetesh Ramesh Naik |
 | 1102 | `NEX2601102` | Vidit Srivastava |
 | 1103 | `NEX2601103` | Atanu Barua |
@@ -1210,6 +1368,15 @@
 | 1198 | `NEX2601198` | Darshan S |
 | 1199 | `NEX2601199` | Md Asad Anwer |
 | 1200 | `NEX2601200` | Laxmi Virupakshi Naik |
+
+</details>
+
+<a name="g1201"></a>
+<details open>
+<summary><b>Interns 1201 &ndash; 1300</b></summary>
+
+| # | Intern ID | Intern Name |
+| :---: | :---: | :--- |
 | 1201 | `NEX2601201` | Neelapuram Tejaswani |
 | 1202 | `NEX2601202` | Charitha Pachva |
 | 1203 | `NEX2601203` | Shubham Nayak |
@@ -1310,6 +1477,15 @@
 | 1298 | `NEX2601298` | Mohammad Sajibul Islam |
 | 1299 | `NEX2601299` | Ashish Saini |
 | 1300 | `NEX2601300` | Gaurav Gajanab Sakhare |
+
+</details>
+
+<a name="g1301"></a>
+<details open>
+<summary><b>Interns 1301 &ndash; 1400</b></summary>
+
+| # | Intern ID | Intern Name |
+| :---: | :---: | :--- |
 | 1301 | `NEX2601301` | Shivam Rajkumar Patel |
 | 1302 | `NEX2601302` | Tharunika.N |
 | 1303 | `NEX2601303` | Pichhili harshitha |
@@ -1410,6 +1586,15 @@
 | 1398 | `NEX2601398` | Blada Chems Eddine |
 | 1399 | `NEX2601399` | Ruqiya Ali  |
 | 1400 | `NEX2601400` | CHEEPURLA HARSHITH |
+
+</details>
+
+<a name="g1401"></a>
+<details open>
+<summary><b>Interns 1401 &ndash; 1500</b></summary>
+
+| # | Intern ID | Intern Name |
+| :---: | :---: | :--- |
 | 1401 | `NEX2601401` | Alexandra-Elena Telescu |
 | 1402 | `NEX2601402` | Bhuvana Lakshmi Nicchenakolla |
 | 1403 | `NEX2601403` | Emmanuella Larbi |
@@ -1510,6 +1695,15 @@
 | 1498 | `NEX2601498` | Konam Pooja |
 | 1499 | `NEX2601499` | Ekwueme Praise Peace |
 | 1500 | `NEX2601500` | Pranjali Chauhan |
+
+</details>
+
+<a name="g1501"></a>
+<details open>
+<summary><b>Interns 1501 &ndash; 1581</b></summary>
+
+| # | Intern ID | Intern Name |
+| :---: | :---: | :--- |
 | 1501 | `NEX2601501` | Adekoya Precious |
 | 1502 | `NEX2601502` | Precious Folagbade |
 | 1503 | `NEX2601503` | Purva Patharkar |
@@ -1591,3 +1785,27 @@
 | 1579 | `NEX2601579` | Manshu Gupta |
 | 1580 | `NEX2601580` | Mahek Mitesh Patel |
 | 1581 | `NEX2601581` | Devya Nand |
+
+</details>
+<!-- list:end -->
+
+---
+
+## <img src="assets/icons/mail.svg" width="22" alt=""> Contact
+
+| Category | Details |
+| :--- | :--- |
+| **Student questions & support** | `nexlevrverify@gmail.com` *(typical reply within a day)* |
+| **Business inquiries** | `nexlevr@janeeshp.com` &middot; [WhatsApp](https://wa.me/917603914829?text=Hi%20NexLevr) &middot; [Book a call](https://cal.com/janeesh) |
+| **Website** | [nexlevr.janeeshp.com](https://nexlevr.janeeshp.com) |
+| **Task submissions** | [NexProof](https://nexproof.janeeshp.com/) *(please don't email your links)* |
+
+<br />
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nexlevr-DC1411?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/103313540/)
+[![Instagram](https://img.shields.io/badge/Instagram-@nexlevr-DC1411?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/nexlevr/)
+[![GitHub](https://img.shields.io/badge/GitHub-Nexlevr-DC1411?style=flat-square&logo=github&logoColor=white)](https://github.com/Nexlevr)
+
+</div>
