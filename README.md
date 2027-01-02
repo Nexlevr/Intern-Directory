@@ -6,8 +6,8 @@
 
 <p align="center">
 <a href="https://nexlevr.janeeshp.com/proof"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/certificate.webp" width="270" alt="Check a certificate"></a>
-<a href="https://forms.gle/HyfprducMprNCnbH9"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/apply.webp" width="270" alt="Apply for the free internship"></a>
-<a href="https://nexlevr.janeeshp.com/tasks"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/tasks.webp" width="270" alt="Browse the internship tasks"></a>
+<a href="https://nexproof.janeeshp.com/#apply"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/apply.webp" width="270" alt="Apply for the free internship"></a>
+<a href="https://nexproof.janeeshp.com"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/tasks.webp" width="270" alt="Courses and tasks on NexProof"></a>
 </p>
 
 <p align="center"><a href="#find-your-name"><strong>Find your name</strong></a> &nbsp;|&nbsp; <a href="#verify-a-certificate"><strong>Verify a certificate</strong></a> &nbsp;|&nbsp; <a href="#internship-cohorts"><strong>Jump to the list</strong></a> &nbsp;|&nbsp; <a href="interns.csv"><strong>Download interns.csv</strong></a></p>
@@ -1690,5 +1690,8 @@ Got a NexLevr certificate to check? It takes a minute.
 
 </div>
 
-<!-- see-every-repo -->
+<!-- nexlevr-links:start -->
+<p align="center"><a href="https://nexlevr.janeeshp.com"><strong>Nexlevr website</strong></a> &nbsp;|&nbsp; <a href="https://nexproof.janeeshp.com"><strong>Courses and tasks on NexProof</strong></a> &nbsp;|&nbsp; <a href="https://nexlevr.github.io/Nexlevr/repos/"><strong>Every repo</strong></a></p>
+
 <p align="center"><a href="https://github.com/Nexlevr"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/section-all.webp" alt="See every Nexlevr repo" width="100%"></a></p>
+<!-- nexlevr-links:end -->
