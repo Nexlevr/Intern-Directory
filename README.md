@@ -2,7 +2,7 @@
 
 <p align="center"><strong>Official Internship Registry</strong></p>
 
-<p align="center"><strong>1595</strong> listed interns &nbsp;&middot;&nbsp; <a href="https://nexlevr.janeeshp.com/">NexLevr website</a></p>
+<p align="center"><strong>1596</strong> listed interns &nbsp;&middot;&nbsp; <a href="https://nexlevr.janeeshp.com/">NexLevr website</a></p>
 
 <p align="center">
 <a href="https://nexlevr.janeeshp.com/proof"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/certificate.webp" width="270" alt="Check a certificate"></a>
@@ -1660,6 +1660,7 @@ Got a NexLevr certificate to check? It takes a minute.
 | 1593 | `NEX2601593` | Rawda Abdallah |
 | 1594 | `NEX2601594` | Selasi Gedjah |
 | 1595 | `NEX2601595` | Saptarsi Jana |
+| 1596 | `NEX2601596` | Astha Shaw |
 
 </div>
 <!-- list:end -->
