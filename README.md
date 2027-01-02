@@ -1689,3 +1689,6 @@ Got a NexLevr certificate to check? It takes a minute.
 [![GitHub](https://img.shields.io/badge/GitHub-Nexlevr-DC1411?style=flat-square&logo=github&logoColor=white)](https://github.com/Nexlevr)
 
 </div>
+
+<!-- see-every-repo -->
+<p align="center"><a href="https://github.com/Nexlevr"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/repos/section-all.webp" alt="See every Nexlevr repo" width="100%"></a></p>
